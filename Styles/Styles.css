@@ -1,0 +1,28 @@
+
+h1{
+    text-align: center;
+    color: blueviolet;
+    
+}
+body{
+    background-color: whitesmoke ;
+}
+p{
+    background-color: tomato;
+}
+*h{
+    text-align: center;
+}
+h2{
+    color:gold;
+}
+h3{
+    color: red;
+}
+button{
+    background-color: rgb(5, 242, 5);
+    text-align: end;
+}
+a{
+    text-align: end;
+}
